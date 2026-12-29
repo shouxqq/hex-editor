@@ -1,0 +1,28 @@
+# Kompilate
+*.exe
+*.obj
+*.o
+build/
+.vs/
+.vscode/
+x64/
+Debug/
+Release/
+
+# Kursunterlagen und persönliche Dokumente (nicht hochladen)
+*.pdf
+*.docx
+Portfolio/
+
+# Private Notizen (Obsidian, Entwürfe)
+.obsidian/
+C++ Portfolio.md
+BITTE-PRUEFEN.md
+Phase2_*.md
+Weiterf*hrende Literatur/
+tt1.txt
+
+# Phase-2-Dokument (Abgabe läuft über PebblePad, nicht über Git)
+Phase2_Abgabe/
+alt/
+build-cmake/

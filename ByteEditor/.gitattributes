@@ -1,0 +1,3 @@
+*.bin binary
+testdata/* -text
+*.bat text eol=crlf
